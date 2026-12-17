@@ -179,7 +179,7 @@ If you have identified a security audit domain not already covered by the prompt
    git switch -c feature/your-prompt-name
    ```
 
-2. Create a new file in `prompts/` named `NN-short-name.md`, where `NN` is the next available two-digit number (currently `29` and up).  Include the four required core sections: Purpose, Prompt, Customization Guide, and What Good Looks Like.  Add Relationship to Other Prompts when overlap with another domain needs clarification.  Use any existing prompt as a structural template.
+2. Create a new file in `prompts/` named `NN-short-name.md`, where `NN` is the next available two-digit number (currently `32` and up).  Include the four required core sections: Purpose, Prompt, Customization Guide, and What Good Looks Like.  Add Relationship to Other Prompts when overlap with another domain needs clarification.  Use any existing prompt as a structural template.
 
 3. Add a row to the **Prompts** table in this README with the new file's name, domain, recommended agent type, and priority level.
 
