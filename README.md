@@ -93,7 +93,7 @@ This repository is a **prompt supply chain**: you are downloading instructions a
 
 - **Branch protection**: `dev` and `main` require pull request reviews before merge
 - **No CI/CD automation**: no GitHub Actions workflows that could execute code from PRs
-- **Read-only by default**: the agent instructions define an explicit execution boundary, and list the actions that require separate operator approval
+- **Read-only by default**: the agent instructions define an explicit execution boundary, and list the actions that require separate operator approval.  Each prompt repeats that boundary and tells the agent to treat audited content as untrusted data, so it holds when a prompt is pasted on its own
 - **Output redaction**: all prompts instruct agents to use `[REDACTED]` for any credentials found
 - **Placeholder safety warnings**: each prompt warns that placeholder values are substituted directly and should come from trusted sources only
 - **Authorized-use reminders**: each prompt includes a notice to only audit codebases you own or have permission to test
