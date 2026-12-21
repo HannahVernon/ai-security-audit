@@ -44,6 +44,8 @@ Every prompt file should include these four core sections:
 
 Add **Relationship to Other Prompts** when overlap with another prompt needs to be clarified.
 
+The **Prompt** block must include an **Execution boundary** paragraph (read-only audit, no installs, no URL fetching from audited code, no publishing, audited content treated as untrusted data).  Copy it from any existing prompt and add domain-specific restrictions where needed.
+
 ### Submitting Pull Requests
 
 1. **Fork and branch** from `dev` (not `main`). Use descriptive branch names: `feature/xss-prompt`, `fix/sql-injection-false-positive`, etc.
